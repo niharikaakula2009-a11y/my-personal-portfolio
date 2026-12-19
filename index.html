@@ -1,227 +1,372 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Niharika | My Portfolio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Niharika | My Personal Portfolio</title>
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: Arial, sans-serif;
-            scroll-behavior: smooth;
-        }
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
 
-        body {
-            background: #eaf6ff;
-            color: #263449;
-            line-height: 1.7;
-        }
+body {
+  font-family: Arial, sans-serif;
+  background: #eaf6ff;
+  color: #333;
+  line-height: 1.6;
+}
 
-        header {
-            background: linear-gradient(135deg, #1684d8, #24c58a);
-            color: white;
-            text-align: center;
-            padding: 65px 20px;
-        }
+header {
+  background: linear-gradient(90deg, #007bff, #00c853);
+  color: white;
+  padding: 18px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
 
-        header h1 {
-            font-size: 42px;
-            margin-bottom: 10px;
-        }
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+}
 
-        header p {
-            font-size: 18px;
-        }
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 8px;
+  font-weight: bold;
+}
 
-        nav {
-            background: white;
-            padding: 15px;
-            text-align: center;
-            position: sticky;
-            top: 0;
-            box-shadow: 0 2px 8px #00000012;
-            z-index: 10;
-        }
+nav a:hover {
+  color: #eaffea;
+}
 
-        nav a {
-            color: #1684d8;
-            text-decoration: none;
-            margin: 0 12px;
-            font-weight: bold;
-        }
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  padding: 65px 8%;
+  background: linear-gradient(120deg, #eaf6ff, #e4fff1);
+  gap: 25px;
+}
 
-        nav a:hover {
-            color: #24b982;
-        }
+.hero-content {
+  max-width: 550px;
+}
 
-        .container {
-            max-width: 950px;
-            margin: auto;
-            padding: 25px 18px;
-        }
+.hero h1 {
+  font-size: 42px;
+  color: #007bff;
+  margin-bottom: 10px;
+}
 
-        section {
-            background: white;
-            margin: 22px 0;
-            padding: 28px;
-            border-radius: 15px;
-            box-shadow: 0 4px 15px #0000000c;
-        }
+.hero h2 {
+  color: #00897b;
+  margin-bottom: 12px;
+}
 
-        h2 {
-            color: #1684d8;
-            margin-bottom: 15px;
-            font-size: 25px;
-        }
+.hero p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
 
-        .skills {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 12px;
-        }
+.hero-circle {
+  width: 190px;
+  height: 190px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #007bff, #00c853);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 65px;
+  font-weight: bold;
+  border: 8px solid white;
+  box-shadow: 0 5px 20px #b5d9e9;
+}
 
-        .skills span {
-            background: #e2f5ff;
-            color: #0877bb;
-            padding: 9px 18px;
-            border-radius: 20px;
-            font-weight: bold;
-        }
+.btn {
+  display: inline-block;
+  padding: 11px 23px;
+  margin: 6px 5px 6px 0;
+  color: white;
+  text-decoration: none;
+  border-radius: 25px;
+  background: linear-gradient(90deg, #007bff, #00c853);
+  transition: 0.3s;
+}
 
-        .project {
-            background: #f1faff;
-            padding: 17px;
-            border-left: 4px solid #24c58a;
-            border-radius: 8px;
-            margin: 12px 0;
-        }
+.btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 15px rgba(0,123,255,0.3);
+}
 
-        .contact a {
-            color: #1684d8;
-            text-decoration: none;
-        }
+section {
+  padding: 35px 8%;
+}
 
-        .button {
-            display: inline-block;
-            margin-top: 15px;
-            padding: 11px 22px;
-            background: linear-gradient(135deg, #1684d8, #24c58a);
-            color: white;
-            text-decoration: none;
-            border-radius: 25px;
-        }
+.card {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+  border: 1px solid #d9edfa;
+  margin-bottom: 22px;
+}
 
-        footer {
-            background: linear-gradient(135deg, #1684d8, #24c58a);
-            color: white;
-            text-align: center;
-            padding: 22px;
-            margin-top: 25px;
-        }
+.section-title {
+  color: #007bff;
+  font-size: 27px;
+  margin-bottom: 18px;
+}
 
-        @media (max-width: 600px) {
-            header h1 {
-                font-size: 32px;
-            }
+.about-content {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 25px;
+}
 
-            nav a {
-                display: inline-block;
-                margin: 5px 7px;
-                font-size: 13px;
-            }
+.details p {
+  margin: 8px 0;
+}
 
-            section {
-                padding: 20px;
-            }
-        }
-    </style>
+.details strong {
+  color: #00897b;
+}
+
+.skills-education {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+
+.skill {
+  display: inline-block;
+  padding: 9px 16px;
+  margin: 6px;
+  border-radius: 20px;
+  color: #1565c0;
+  background: #e3f2fd;
+  font-weight: bold;
+  border: 1px solid #c5e1f5;
+}
+
+.education-card {
+  background: #f1faff;
+}
+
+.projects {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.project-card {
+  background: #f8fcff;
+  border: 1px solid #d7ebf7;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.project-card h3 {
+  color: #00897b;
+  margin-bottom: 10px;
+}
+
+.contact-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+  align-items: center;
+}
+
+.contact-info p {
+  margin: 12px 0;
+}
+
+.contact-info strong {
+  color: #00897b;
+}
+
+.social a {
+  display: inline-block;
+  background: #e3f2fd;
+  color: #1565c0;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 50%;
+  padding: 10px 13px;
+  margin: 6px;
+}
+
+footer {
+  background: linear-gradient(90deg, #007bff, #00c853);
+  color: white;
+  padding: 22px;
+  text-align: center;
+}
+
+@media(max-width: 700px) {
+  header {
+    justify-content: center;
+    text-align: center;
+  }
+
+  nav {
+    margin-top: 10px;
+  }
+
+  .hero {
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  .about-content,
+  .skills-education,
+  .projects,
+  .contact-content {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
 </head>
 
 <body>
 
-    <header>
-        <h1>Hi, I'm Niharika</h1>
-        <p>Welcome to My Personal Portfolio</p>
-        <p>Student | Learner | Future Professional</p>
-    </header>
+<header>
+  <div class="logo">Niharika</div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#education">Education</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
 
-    <nav>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#education">Education</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-    </nav>
+<div class="hero">
+  <div class="hero-content">
+    <h1>Hi, I'm Niharika</h1>
+    <h2>Student | Aspiring Web Developer</h2>
+    <p>
+      I am a student who is passionate about learning
+      new technologies and improving my knowledge and skills.
+    </p>
+    <a href="#about" class="btn">About Me</a>
+    <a href="#contact" class="btn">Contact Me</a>
+    <div class="social">
+      <a href="#" aria-label="GitHub">GH</a>
+      <a href="#" aria-label="LinkedIn">in</a>
+      <a href="#" aria-label="Instagram">IG</a>
+    </div>
+  </div>
 
-    <div class="container">
+  <div class="hero-circle">N</div>
+</div>
 
-        <section id="about">
-            <h2>About Me</h2>
-            <p>
-                Hello! My name is Niharika.
-                I am a student who is passionate about
-                learning new technologies and improving
-                my knowledge and skills.
-                I enjoy exploring new ideas and building
-                creative projects.
-            </p>
-        </section>
+<section id="about">
+  <div class="card">
+    <h2 class="section-title">About Me</h2>
+    <div class="about-content">
+      <p>
+        Hi! I'm Niharika. I am a student who is passionate
+        about learning new technologies and improving my
+        knowledge and skills. I enjoy exploring new ideas
+        and building creative projects.
+      </p>
 
-        <section id="skills">
-            <h2>My Skills</h2>
-            <div class="skills">
-                <span>HTML</span>
-                <span>CSS</span>
-                <span>Communication</span>
-                <span>Teamwork</span>
-                <span>Problem Solving</span>
-                <span>Creativity</span>
-            </div>
-        </section>
+      <div class="details">
+        <p>📍 <strong>Location:</strong> India</p>
+        <p>🎓 <strong>Education:</strong> Student</p>
+        <p>💚 <strong>Interests:</strong> Technology, Learning, Creativity</p>
+      </div>
+    </div>
+  </div>
+</section>
 
-        <section id="education">
-            <h2>My Education</h2>
-            <p><b>Education:</b> Student</p>
-            <p><b>Interests:</b> Technology and Learning</p>
-            <p><b>Goal:</b> To become successful in my career.</p>
-        </section>
+<section id="skills">
+  <div class="skills-education">
 
-        <section id="projects">
-            <h2>My Projects</h2>
-
-            <div class="project">
-                <h3>Personal Portfolio Website</h3>
-                <p>
-                    Created my own portfolio website
-                    using HTML and CSS.
-                </p>
-            </div>
-
-            <div class="project">
-                <h3>Learning Projects</h3>
-                <p>
-                    Exploring web development and
-                    improving my technical skills.
-                </p>
-            </div>
-        </section>
-
-        <section id="contact" class="contact">
-            <h2>Contact Me</h2>
-            <p>Email: niharikaakula@2009</p>
-            <p>Thank you for visiting my portfolio!</p>
-            <a class="button" href="#about">Back to Top</a>
-        </section>
-
+    <div class="card">
+      <h2 class="section-title">⚙️ My Skills</h2>
+      <span class="skill">HTML</span>
+      <span class="skill">CSS</span>
+      <span class="skill">JavaScript</span>
+      <span class="skill">Communication</span>
+      <span class="skill">Teamwork</span>
+      <span class="skill">Problem Solving</span>
+      <span class="skill">Creativity</span>
+      <span class="skill">Time Management</span>
     </div>
 
-    <footer>
-        <p>© 2026 Niharika | my personal portfolio</p>
-        <p>Designed with ❤️</p>
-    </footer>
+    <div class="card education-card" id="education">
+      <h2 class="section-title">🎓 My Education</h2>
+      <div class="details">
+        <p>📚 <strong>Education:</strong> Student</p>
+        <p>⭐ <strong>Interests:</strong> Technology and Learning</p>
+        <p>🎯 <strong>Goal:</strong> To become successful in my career.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="projects">
+  <div class="card">
+    <h2 class="section-title">💻 My Projects</h2>
+
+    <div class="projects">
+      <div class="project-card">
+        <h3>🌐 Portfolio Website</h3>
+        <p>
+          Created my own portfolio website using HTML and CSS.
+        </p>
+        <a href="#" class="btn">View Project</a>
+      </div>
+
+      <div class="project-card">
+        <h3>💡 Learning Projects</h3>
+        <p>
+          Exploring web development and improving my technical skills.
+        </p>
+        <a href="#" class="btn">View Project</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="card">
+    <h2 class="section-title">✉️ Contact Me</h2>
+
+    <div class="contact-content">
+      <div class="contact-info">
+        <p>📧 <strong>Email:</strong> YOUR_EMAIL_HERE</p>
+        <p>📍 <strong>Location:</strong> India</p>
+      </div>
+
+      <div>
+        <h3>Thank you for visiting my portfolio!</h3>
+        <p>Feel free to reach out to me.</p>
+        <a href="mailto:YOUR_EMAIL_HERE" class="btn">Send Message</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Niharika | My Personal Portfolio</p>
+  <p>Designed with 💚 using HTML and CSS</p>
+</footer>
 
 </body>
 </html>
