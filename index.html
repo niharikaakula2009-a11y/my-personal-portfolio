@@ -6,15 +6,6 @@
 <title>Niharika | Student Portfolio</title>
 
 <style>
-:root {
-  --bg: #0b1020;
-  --panel: #151d33;
-  --text: #f4f6ff;
-  --muted: #b7c0d8;
-  --accent: #a78bfa;
-  --accent2: #67e8f9;
-}
-
 * {
   margin: 0;
   padding: 0;
@@ -24,42 +15,40 @@
 
 body {
   font-family: Arial, sans-serif;
-  background: var(--bg);
-  color: var(--text);
+  background: #0b1020;
+  color: white;
   line-height: 1.7;
 }
 
-header {
-  position: sticky;
-  top: 0;
-  background: #0b1020;
-  padding: 18px 8%;
+nav {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  padding: 20px 8%;
+  background: #11182b;
   flex-wrap: wrap;
-  z-index: 100;
-  border-bottom: 1px solid #293450;
 }
 
-header h2 {
-  color: var(--accent);
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #a78bfa;
 }
 
 nav a {
-  color: var(--text);
+  color: white;
   text-decoration: none;
-  margin-left: 18px;
-  font-size: 15px;
+  margin-left: 15px;
 }
 
 nav a:hover {
-  color: var(--accent2);
+  color: #38bdf8;
 }
 
-section {
-  padding: 65px 8%;
-  scroll-margin-top: 75px;
+main {
+  max-width: 1100px;
+  margin: auto;
+  padding: 0 25px;
 }
 
 .hero {
@@ -67,103 +56,146 @@ section {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  align-items: center;
-  text-align: center;
 }
 
-.hero h1 {
-  font-size: 45px;
-  color: var(--accent);
-  margin-bottom: 12px;
+.eyebrow {
+  color: #38bdf8;
+  font-weight: bold;
 }
 
-.hero p {
-  color: var(--muted);
-  font-size: 18px;
+h1 {
+  font-size: 3.5rem;
+  line-height: 1.2;
+  margin: 15px 0;
+}
+
+h1 span {
+  color: #a78bfa;
+}
+
+.hero p, .about, .card p {
+  color: #c4c9d8;
 }
 
 .btn {
   display: inline-block;
+  width: fit-content;
   margin-top: 22px;
-  padding: 12px 25px;
-  background: var(--accent);
-  color: #0b1020;
+  padding: 12px 22px;
+  border-radius: 30px;
+  background: #a78bfa;
+  color: #101426;
   text-decoration: none;
-  border-radius: 25px;
   font-weight: bold;
+  border: none;
+  cursor: pointer;
+}
+
+section {
+  padding: 55px 0;
 }
 
 .section-title {
-  color: var(--accent2);
-  font-size: 30px;
-  margin-bottom: 25px;
+  font-size: 2rem;
+  margin-bottom: 22px;
+}
+
+.section-title:after {
+  content: "";
+  display: block;
+  width: 58px;
+  height: 4px;
+  background: #38bdf8;
+  margin-top: 9px;
+  border-radius: 5px;
 }
 
 .card {
-  background: var(--panel);
-  padding: 25px;
-  border-radius: 15px;
-  border: 1px solid #293450;
-  margin-bottom: 20px;
+  background: linear-gradient(145deg, #18223b, #11182b);
+  border: 1px solid #ffffff20;
+  border-radius: 18px;
+  padding: 23px;
+  margin-bottom: 18px;
 }
 
 .card h3 {
-  color: var(--accent);
+  color: #d9ccff;
   margin-bottom: 10px;
 }
 
-.card p {
-  color: var(--muted);
+.info {
+  display: flex;
+  gap: 12px;
+  margin: 10px 0;
+  flex-wrap: wrap;
 }
 
-.tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
+.info strong {
+  min-width: 100px;
+  color: #d9ccff;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 18px;
 }
 
 .tag {
-  background: var(--panel);
-  color: var(--accent2);
-  padding: 9px 18px;
+  display: inline-block;
+  border: 1px solid #a78bfa66;
+  color: #ddd2ff;
   border-radius: 20px;
-  border: 1px solid #293450;
+  padding: 6px 12px;
+  margin: 5px;
 }
 
-.contact a {
-  color: var(--accent2);
-  text-decoration: none;
+#sayhello label {
+  display: block;
+  margin-top: 15px;
+  color: #d9ccff;
+}
+
+#sayhello input,
+#sayhello textarea {
+  width: 100%;
+  padding: 12px;
+  margin-top: 7px;
+  border-radius: 8px;
+  border: 1px solid #ffffff30;
+  background: #0b1020;
+  color: white;
+  font-size: 15px;
+}
+
+#sayhello textarea {
+  resize: vertical;
+}
+
+#sayhello input:focus,
+#sayhello textarea:focus {
+  outline: 2px solid #a78bfa;
 }
 
 footer {
   text-align: center;
-  padding: 25px;
-  color: var(--muted);
-  border-top: 1px solid #293450;
+  padding: 30px 15px;
+  color: #c4c9d8;
+  border-top: 1px solid #ffffff18;
 }
 
-@media (max-width: 700px) {
-  header {
-    flex-direction: column;
-    gap: 12px;
-  }
-
+@media(max-width:600px) {
   nav {
-    text-align: center;
+    padding: 15px 5%;
   }
 
   nav a {
-    display: inline-block;
-    margin: 5px;
-    font-size: 13px;
+    margin: 5px 8px 5px 0;
+    font-size: .85rem;
   }
 
-  .hero h1 {
-    font-size: 34px;
-  }
-
-  section {
-    padding: 45px 6%;
+  h1 {
+    font-size: 2.5rem;
   }
 }
 </style>
@@ -171,53 +203,68 @@ footer {
 
 <body>
 
-<header>
-  <h2>NIHARIKA</h2>
-  <nav>
+<nav>
+  <div class="logo">NIHARIKA</div>
+  <div>
     <a href="#about">About</a>
     <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#languages">Coding Languages</a>
     <a href="#projects">IPS Projects</a>
     <a href="#contact">Contact</a>
-  </nav>
-</header>
+    <a href="#sayhello">Say Hello</a>
+  </div>
+</nav>
 
-<section class="hero" id="home">
-  <p>Student Portfolio • B.Tech CSE (AIDD)</p>
-  <h1>Hello, I'm<br>Niharika</h1>
+<main>
+
+<header class="hero">
+  <div class="eyebrow">Student Portfolio • B.Tech CSE (AIDD)</div>
+
+  <h1>Hello, I'm<br>
+    <span>Niharika</span>
+  </h1>
+
   <p>
     I am a first-year engineering student at JAIN University,
     interested in technology, creative problem-solving and
-    learning how AI and data-driven ideas can solve real-life problems.
+    learning how Artificial Intelligence can solve real-life problems.
   </p>
-  <a href="#about" class="btn">Explore my portfolio ↓</a>
-</section>
+
+  <a class="btn" href="#about">Explore My Portfolio ↓</a>
+</header>
 
 <section id="about">
   <h2 class="section-title">About Me</h2>
 
-  <div class="card">
-    <p>
-      I am a passionate and curious first-year engineering student
-      at JAIN University. I enjoy exploring new technologies,
-      improving my technical knowledge and understanding how
-      technology can be used to solve everyday problems.
-      I believe in continuous learning, creativity and teamwork.
-      My aim is to develop my skills and become a confident
-      computer science professional.
-    </p>
-  </div>
+  <p class="about">
+    I am an enthusiastic computer science student who enjoys
+    learning new technologies, developing practical skills and
+    exploring creative ideas. I am interested in Artificial
+    Intelligence, problem-solving and building useful solutions
+    for everyday challenges.
+  </p>
 
-  <div class="card">
-    <p><strong>Name</strong></p>
-    <p>Niharika</p>
-    <br>
+  <div class="card" style="margin-top:20px">
+    <div class="info">
+      <strong>Name</strong>
+      <span>Niharika</span>
+    </div>
 
-    <p><strong>College</strong></p>
-    <p>JAIN University</p>
-    <br>
+    <div class="info">
+      <strong>Location</strong>
+      <span>India</span>
+    </div>
 
-    <p><strong>Course</strong></p>
-    <p>B.Tech – Computer Science and Engineering (AIDD)</p>
+    <div class="info">
+      <strong>College</strong>
+      <span>JAIN University</span>
+    </div>
+
+    <div class="info">
+      <strong>Course</strong>
+      <span>B.Tech – Computer Science and Engineering (AIDD)</span>
+    </div>
   </div>
 </section>
 
@@ -225,12 +272,21 @@ footer {
   <h2 class="section-title">Education</h2>
 
   <div class="card">
+    <h3>Narayana</h3>
+    <p><strong>Andhra Pradesh</strong></p>
+    <p>
+      Completed my school education at Narayana, Andhra Pradesh,
+      building a foundation for my further studies.
+    </p>
+  </div>
+
+  <div class="card">
     <h3>JAIN University</h3>
-    <p>B.Tech – Computer Science and Engineering (AIDD)</p>
+    <p><strong>B.Tech – Computer Science and Engineering (AIDD)</strong></p>
     <p>
       Currently pursuing my undergraduate engineering studies
-      and building a foundation in computing, AI, design thinking
-      and problem-solving.
+      and learning computing, Artificial Intelligence and
+      problem-solving.
     </p>
   </div>
 </section>
@@ -238,67 +294,162 @@ footer {
 <section id="skills">
   <h2 class="section-title">Interests & Skills</h2>
 
-  <div class="tags">
-    <span class="tag">Problem Solving</span>
-    <span class="tag">Artificial Intelligence</span>
-    <span class="tag">Computer Science</span>
-    <span class="tag">Creative Thinking</span>
-    <span class="tag">Teamwork</span>
-    <span class="tag">Presentation Skills</span>
-    <span class="tag">Learning New Technologies</span>
+  <span class="tag">Problem Solving</span>
+  <span class="tag">Artificial Intelligence</span>
+  <span class="tag">Computer Science</span>
+  <span class="tag">Creative Thinking</span>
+  <span class="tag">Teamwork</span>
+  <span class="tag">Communication</span>
+  <span class="tag">Learning New Technologies</span>
+  <span class="tag">Data Analysis</span>
+</section>
+
+<section id="languages">
+  <h2 class="section-title">Coding Languages</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>C</h3>
+      <p>Learning programming fundamentals and logical thinking.</p>
+    </div>
+
+    <div class="card">
+      <h3>Python</h3>
+      <p>Exploring programming, problem-solving and automation.</p>
+    </div>
+
+    <div class="card">
+      <h3>Java</h3>
+      <p>Learning object-oriented programming concepts.</p>
+    </div>
+
+    <div class="card">
+      <h3>HTML</h3>
+      <p>Creating the structure of web pages.</p>
+    </div>
+
+    <div class="card">
+      <h3>CSS</h3>
+      <p>Designing and styling attractive websites.</p>
+    </div>
+
+    <div class="card">
+      <h3>JavaScript</h3>
+      <p>Exploring interactive features for websites.</p>
+    </div>
+
   </div>
 </section>
 
 <section id="projects">
   <h2 class="section-title">IPS Projects</h2>
 
-  <div class="card">
-    <h3>Smart Waste Management System</h3>
-    <p>
-      Exploring practical ways to separate wet and dry waste,
-      improve waste collection and promote a cleaner environment.
-    </p>
+  <div class="grid">
+
+    <article class="card">
+      <h3>Smart Waste Management System</h3>
+      <p>
+        Exploring ways to improve waste collection and
+        encourage proper waste segregation to keep public
+        places clean.
+      </p>
+    </article>
+
+    <article class="card">
+      <h3>Women Safety Alert System</h3>
+      <p>
+        Exploring a simple safety alert concept that can
+        help people quickly contact trusted emergency
+        support when needed.
+      </p>
+    </article>
+
+    <article class="card">
+      <h3>Smart Water Monitoring System</h3>
+      <p>
+        Exploring ways to monitor water usage and identify
+        wastage to encourage responsible water conservation.
+      </p>
+    </article>
+
   </div>
 
-  <div class="card">
-    <h3>Women Safety Alert System</h3>
-    <p>
-      Exploring technology-based safety solutions that can help
-      people send emergency alerts to trusted contacts when needed.
-    </p>
-  </div>
-
-  <div class="card">
-    <h3>Smart Water Monitoring System</h3>
-    <p>
-      Studying ways to monitor water usage, identify unnecessary
-      wastage and encourage responsible water conservation.
-    </p>
-  </div>
-
-  <p style="color: var(--muted);">
-    These are student project topics and problem explorations,
-    not claims of completed software products.
+  <p class="about" style="margin-top:15px">
+    These are student project concepts focused on identifying
+    real-life problems and exploring possible solutions.
   </p>
 </section>
 
-<section id="contact" class="contact">
+<section id="contact">
   <h2 class="section-title">Contact</h2>
 
   <div class="card">
     <p>
-      Thank you for visiting my portfolio. I am always interested
-      in learning, collaborating and exploring new ideas.
+      Thank you for visiting my portfolio. I am always
+      interested in learning, collaborating and exploring
+      new ideas.
     </p>
-    <br>
 
-    <p>Email: niharikakula2009@gmail.com</p>
-    <p>LinkedIn: Akula Niharika</p>
+    <p><strong>Email:</strong> Add your email address</p>
+    <p><strong>LinkedIn:</strong> Add your profile link</p>
   </div>
 </section>
 
+<section id="sayhello">
+  <h2 class="section-title">Say Hello</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>📍 Location</h3>
+      <p>India</p>
+    </div>
+
+    <div class="card">
+      <h3>📧 Email</h3>
+      <p>Add your email address</p>
+    </div>
+
+    <div class="card">
+      <h3>💼 LinkedIn</h3>
+      <p>Add your LinkedIn profile link</p>
+    </div>
+
+  </div>
+
+  <div class="card">
+    <h3>Send Me a Message</h3>
+
+    <form action="mailto:your-email@example.com"
+          method="post" enctype="text/plain">
+
+      <label for="name">Your Name</label>
+      <input type="text" id="name" name="Name"
+             placeholder="Enter your name" required>
+
+      <label for="email">Your Email</label>
+      <input type="email" id="email" name="Email"
+             placeholder="Enter your email" required>
+
+      <label for="message">Your Message</label>
+      <textarea id="message" name="Message"
+                rows="5" placeholder="Write your message"
+                required></textarea>
+
+      <button class="btn" type="submit">
+        Send Message →
+      </button>
+
+    </form>
+  </div>
+</section>
+
+</main>
+
 <footer>
-  <p>© 2026 Niharika • Personal Student Portfolio</p>
+  © 2026 Niharika • Personal Student Portfolio
+  <p>Designed with ❤️ by Niharika</p>
 </footer>
 
 </body>
